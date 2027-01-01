@@ -12,7 +12,7 @@ jobs:
       - name: "Checkout changes"
         uses: actions/checkout@v7
       - name: 'Setup Node'
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: yarn
@@ -58,7 +58,7 @@ jobs:
           name: build-artifact
           path: packages
       - name: 'Setup Node'
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: yarn
@@ -92,7 +92,7 @@ jobs:
           name: build-artifact
           path: packages
       - name: 'Setup Node'
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: yarn
